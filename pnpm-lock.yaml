@@ -13,8 +13,8 @@ importers:
   .:
     dependencies:
       convex:
-        specifier: 1.46.0
-        version: 1.46.0(react@19.2.8)
+        specifier: 1.48.0
+        version: 1.48.0(react@19.2.8)
       next:
         specifier: 16.4.5
         version: 16.4.5(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@22.20.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -48,7 +48,7 @@ importers:
         version: 19.3.0(@types/react@19.3.0)
       convex-test:
         specifier: 0.0.59
-        version: 0.0.59(convex@1.46.0(react@19.2.8))
+        version: 0.0.59(convex@1.48.0(react@19.2.8))
       eslint:
         specifier: 9.39.5
         version: 9.39.5
@@ -1137,8 +1137,8 @@ packages:
     peerDependencies:
       convex: ^1.43.0
 
-  convex@1.46.0:
-    resolution: {integrity: sha512-dhBwDQTZDOhi5SUGAX17EWNehCdNq6/UFrSL0eLZuGfMkdsQbCVWVRZCzbZ5CF+/pgvoGxtApbEoTSipqL4JTw==}
+  convex@1.48.0:
+    resolution: {integrity: sha512-M9jEgTvCN8ziP/VgQQUH+j0ijM7g+NmQd8tFlvETK8/HMC/aaqHZwcu4hBO30X5DV2VIyYK4mOoLQGIb1766ew==}
     engines: {node: '>=20.0.0', npm: '>=7.0.0'}
     hasBin: true
     peerDependencies:
@@ -2036,8 +2036,8 @@ packages:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  prettier@3.9.9:
-    resolution: {integrity: sha512-Z/CJHIkdujO/OtN7nXUii0Rf3VT5SRuhjBA82Xvu2XhBUgX3nhP67T0LHceBdQLex7OOFGTox+Q5Yg8Jk2Qivg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -3394,14 +3394,14 @@ snapshots:
 
   convert-source-map@2.0.0: {}
 
-  convex-test@0.0.59(convex@1.46.0(react@19.2.8)):
+  convex-test@0.0.59(convex@1.48.0(react@19.2.8)):
     dependencies:
-      convex: 1.46.0(react@19.2.8)
+      convex: 1.48.0(react@19.2.8)
 
-  convex@1.46.0(react@19.2.8):
+  convex@1.48.0(react@19.2.8):
     dependencies:
       esbuild: 0.27.0
-      prettier: 3.9.9
+      prettier: 3.10.2
       ws: 8.21.0
     optionalDependencies:
       react: 19.2.8
@@ -4428,7 +4428,7 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier@3.9.9: {}
+  prettier@3.10.2: {}
 
   prop-types@15.8.1:
     dependencies:
